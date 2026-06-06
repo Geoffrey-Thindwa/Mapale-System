@@ -1,0 +1,280 @@
+/**
+ * Form Styles for SMS
+ */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Form groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group-inline {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-group-inline .form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+label.required::after {
+    content: ' *';
+    color: #dc3545;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="time"],
+input[type="datetime-local"],
+input[type="number"],
+input[type="tel"],
+input[type="url"],
+textarea,
+select {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.2);
+    background: #fafbfc;
+}
+
+input:disabled,
+textarea:disabled,
+select:disabled {
+    background: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+select {
+    cursor: pointer;
+}
+
+/* Checkboxes and Radio buttons */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.form-check label {
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* Form validation */
+input:invalid,
+textarea:invalid,
+select:invalid {
+    border-color: #dc3545;
+}
+
+input:valid,
+textarea:valid,
+select:valid {
+    border-color: #28a745;
+}
+
+.form-error {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.form-help {
+    color: #999;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* Form buttons */
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.form-buttons .btn {
+    flex: 0;
+}
+
+/* Horizontal form layout */
+.form-horizontal {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.form-horizontal label {
+    grid-column: 1;
+}
+
+.form-horizontal .form-group {
+    grid-column: 2;
+}
+
+/* Readonly fields */
+.form-control-static {
+    padding: 10px 12px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+}
+
+/* Input groups */
+.input-group {
+    display: flex;
+    gap: 0;
+}
+
+.input-group input,
+.input-group select {
+    flex: 1;
+    border-radius: 0;
+}
+
+.input-group input:first-child,
+.input-group select:first-child {
+    border-radius: 5px 0 0 5px;
+}
+
+.input-group input:last-child,
+.input-group select:last-child {
+    border-radius: 0 5px 5px 0;
+}
+
+.input-group .btn {
+    border-radius: 0 5px 5px 0;
+    padding: 10px 15px;
+    white-space: nowrap;
+}
+
+/* Form modal */
+.modal-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.modal-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-form .form-buttons {
+    margin-top: 30px;
+}
+
+/* Inline form */
+.form-inline {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.form-inline .form-group {
+    flex: 0;
+    margin-bottom: 0;
+}
+
+/* Responsive forms */
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-horizontal {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-horizontal label {
+        grid-column: 1;
+    }
+    
+    .form-horizontal .form-group {
+        grid-column: 1;
+    }
+    
+    .form-buttons {
+        flex-direction: column;
+        justify-content: stretch;
+    }
+    
+    .form-buttons .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-inline {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .form-inline .form-group {
+        width: 100%;
+    }
+    
+    .form-inline input,
+    .form-inline select,
+    .form-inline button {
+        width: 100%;
+    }
+}

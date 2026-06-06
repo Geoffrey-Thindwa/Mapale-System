@@ -1,0 +1,216 @@
+/**
+ * Responsive Design Utilities for SMS
+ */
+
+/* Breakpoints */
+:root {
+    --xs: 0;
+    --sm: 480px;
+    --md: 768px;
+    --lg: 1024px;
+    --xl: 1200px;
+    --xxl: 1400px;
+}
+
+/* Extra small devices (portrait phones) */
+@media (max-width: 479px) {
+    .d-none-xs { display: none !important; }
+    .d-block-xs { display: block !important; }
+    .d-flex-xs { display: flex !important; }
+    .d-inline-xs { display: inline !important; }
+    .d-inline-block-xs { display: inline-block !important; }
+    
+    .text-center-xs { text-align: center !important; }
+    .text-left-xs { text-align: left !important; }
+    .text-right-xs { text-align: right !important; }
+    
+    .hide-xs { display: none !important; }
+}
+
+/* Small devices (landscape phones) */
+@media (min-width: 480px) and (max-width: 767px) {
+    .d-none-sm { display: none !important; }
+    .d-block-sm { display: block !important; }
+    .d-flex-sm { display: flex !important; }
+    
+    .hide-sm { display: none !important; }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .d-none-md { display: none !important; }
+    .d-block-md { display: block !important; }
+    .d-flex-md { display: flex !important; }
+    
+    .hide-md { display: none !important; }
+}
+
+/* Large devices (desktops) */
+@media (min-width: 1024px) and (max-width: 1199px) {
+    .d-none-lg { display: none !important; }
+    .d-block-lg { display: block !important; }
+    .d-flex-lg { display: flex !important; }
+    
+    .hide-lg { display: none !important; }
+}
+
+/* Extra large devices (large desktops) */
+@media (min-width: 1200px) {
+    .d-none-xl { display: none !important; }
+    .d-block-xl { display: block !important; }
+    .d-flex-xl { display: flex !important; }
+    
+    .hide-xl { display: none !important; }
+}
+
+/* Responsive typography */
+@media (max-width: 479px) {
+    h1 { font-size: 20px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 16px; }
+    h4 { font-size: 15px; }
+    h5 { font-size: 14px; }
+    h6 { font-size: 13px; }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 18px; }
+    h4 { font-size: 16px; }
+    h5 { font-size: 15px; }
+    h6 { font-size: 14px; }
+}
+
+/* Responsive grid columns */
+@media (max-width: 479px) {
+    .col-xs-12 { flex: 0 0 100%; }
+    .col-xs-11 { flex: 0 0 91.66%; }
+    .col-xs-10 { flex: 0 0 83.33%; }
+    .col-xs-9 { flex: 0 0 75%; }
+    .col-xs-8 { flex: 0 0 66.66%; }
+    .col-xs-7 { flex: 0 0 58.33%; }
+    .col-xs-6 { flex: 0 0 50%; }
+    .col-xs-5 { flex: 0 0 41.66%; }
+    .col-xs-4 { flex: 0 0 33.33%; }
+    .col-xs-3 { flex: 0 0 25%; }
+    .col-xs-2 { flex: 0 0 16.66%; }
+    .col-xs-1 { flex: 0 0 8.33%; }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+    .col-sm-12 { flex: 0 0 100%; }
+    .col-sm-11 { flex: 0 0 91.66%; }
+    .col-sm-10 { flex: 0 0 83.33%; }
+    .col-sm-9 { flex: 0 0 75%; }
+    .col-sm-8 { flex: 0 0 66.66%; }
+    .col-sm-7 { flex: 0 0 58.33%; }
+    .col-sm-6 { flex: 0 0 50%; }
+    .col-sm-5 { flex: 0 0 41.66%; }
+    .col-sm-4 { flex: 0 0 33.33%; }
+    .col-sm-3 { flex: 0 0 25%; }
+    .col-sm-2 { flex: 0 0 16.66%; }
+    .col-sm-1 { flex: 0 0 8.33%; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .col-md-12 { flex: 0 0 100%; }
+    .col-md-11 { flex: 0 0 91.66%; }
+    .col-md-10 { flex: 0 0 83.33%; }
+    .col-md-9 { flex: 0 0 75%; }
+    .col-md-8 { flex: 0 0 66.66%; }
+    .col-md-7 { flex: 0 0 58.33%; }
+    .col-md-6 { flex: 0 0 50%; }
+    .col-md-5 { flex: 0 0 41.66%; }
+    .col-md-4 { flex: 0 0 33.33%; }
+    .col-md-3 { flex: 0 0 25%; }
+    .col-md-2 { flex: 0 0 16.66%; }
+    .col-md-1 { flex: 0 0 8.33%; }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+    .col-lg-12 { flex: 0 0 100%; }
+    .col-lg-11 { flex: 0 0 91.66%; }
+    .col-lg-10 { flex: 0 0 83.33%; }
+    .col-lg-9 { flex: 0 0 75%; }
+    .col-lg-8 { flex: 0 0 66.66%; }
+    .col-lg-7 { flex: 0 0 58.33%; }
+    .col-lg-6 { flex: 0 0 50%; }
+    .col-lg-5 { flex: 0 0 41.66%; }
+    .col-lg-4 { flex: 0 0 33.33%; }
+    .col-lg-3 { flex: 0 0 25%; }
+    .col-lg-2 { flex: 0 0 16.66%; }
+    .col-lg-1 { flex: 0 0 8.33%; }
+}
+
+@media (min-width: 1200px) {
+    .col-xl-12 { flex: 0 0 100%; }
+    .col-xl-11 { flex: 0 0 91.66%; }
+    .col-xl-10 { flex: 0 0 83.33%; }
+    .col-xl-9 { flex: 0 0 75%; }
+    .col-xl-8 { flex: 0 0 66.66%; }
+    .col-xl-7 { flex: 0 0 58.33%; }
+    .col-xl-6 { flex: 0 0 50%; }
+    .col-xl-5 { flex: 0 0 41.66%; }
+    .col-xl-4 { flex: 0 0 33.33%; }
+    .col-xl-3 { flex: 0 0 25%; }
+    .col-xl-2 { flex: 0 0 16.66%; }
+    .col-xl-1 { flex: 0 0 8.33%; }
+}
+
+/* Responsive margins and padding */
+@media (max-width: 479px) {
+    .m-sm-0 { margin: 0 !important; }
+    .p-sm-0 { padding: 0 !important; }
+    .mt-sm-5 { margin-top: 5px !important; }
+    .mb-sm-5 { margin-bottom: 5px !important; }
+    .pt-sm-10 { padding-top: 10px !important; }
+    .pb-sm-10 { padding-bottom: 10px !important; }
+}
+
+/* Show/hide by breakpoint */
+.show-for-small { display: none; }
+.show-for-medium { display: none; }
+.show-for-large { display: none; }
+
+@media (max-width: 479px) {
+    .show-for-small { display: block; }
+    .hide-for-small { display: none; }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+    .show-for-medium { display: block; }
+    .hide-for-medium { display: none; }
+}
+
+@media (min-width: 768px) {
+    .show-for-large { display: block; }
+    .hide-for-large { display: none; }
+}
+
+/* Responsive flex */
+@media (max-width: 767px) {
+    .flex-column-mobile {
+        flex-direction: column;
+    }
+    
+    .flex-wrap-mobile {
+        flex-wrap: wrap;
+    }
+}
+
+/* Print styles */
+@media print {
+    .no-print { display: none !important; }
+    .print-only { display: block !important; }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    a {
+        color: black;
+        text-decoration: underline;
+    }
+}
